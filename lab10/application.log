@@ -1,0 +1,55 @@
+груд. 08, 2026 5:12:22 ПП task2_3.CipherDemo main
+INFO: CipherDemo started. Initial locale: en
+груд. 08, 2026 5:13:03 ПП task2_3.CipherDemo encryptFile
+INFO: Starting encryption to file: encrypted.txt
+груд. 08, 2026 5:13:03 ПП task2_3.CipherDemo encryptFile
+INFO: Encryption completed successfully: encrypted.txt
+груд. 08, 2026 5:13:03 ПП task2_3.CipherDemo decryptFile
+INFO: Starting decryption from file: encrypted.txt
+груд. 08, 2026 5:13:03 ПП task2_3.CipherDemo decryptFile
+INFO: Decryption completed successfully: encrypted.txt
+груд. 08, 2026 5:13:49 ПП task2_3.CipherDemo decryptFile
+INFO: Starting decryption from file: encrypted.txt
+груд. 08, 2026 5:13:49 ПП task2_3.CipherDemo decryptFile
+INFO: Decryption completed successfully: encrypted.txt
+груд. 08, 2026 5:14:36 ПП task2_3.CipherDemo handleDecryptExistingFile
+INFO: Empty path entered. Using default file: encrypted.txt
+груд. 08, 2026 5:14:38 ПП task2_3.CipherDemo decryptFile
+INFO: Starting decryption from file: encrypted.txt
+груд. 08, 2026 5:14:38 ПП task2_3.CipherDemo decryptFile
+INFO: Decryption completed successfully: encrypted.txt
+груд. 08, 2026 5:15:08 ПП task2_3.CipherDemo demonstrateLoggingLevels
+INFO: [INFO] Written to application.log, but blocked by ConsoleHandler (WARNING).
+груд. 08, 2026 5:15:08 ПП task2_3.CipherDemo demonstrateLoggingLevels
+WARNING: [WARNING] Written to BOTH application.log and Console.
+груд. 08, 2026 5:15:08 ПП task2_3.CipherDemo demonstrateLoggingLevels
+SEVERE: [SEVERE] Written to BOTH application.log and Console.
+груд. 08, 2026 5:15:35 ПП task2_3.CipherDemo readKeyChar
+WARNING: Empty key entered. Falling back to default key 'A'.
+груд. 08, 2026 5:15:35 ПП task2_3.CipherDemo encryptFile
+INFO: Starting encryption to file: encrypted.txt
+груд. 08, 2026 5:15:35 ПП task2_3.CipherDemo encryptFile
+INFO: Encryption completed successfully: encrypted.txt
+груд. 08, 2026 5:15:35 ПП task2_3.CipherDemo decryptFile
+INFO: Starting decryption from file: encrypted.txt
+груд. 08, 2026 5:15:35 ПП task2_3.CipherDemo decryptFile
+INFO: Decryption completed successfully: encrypted.txt
+груд. 08, 2026 5:15:50 ПП task2_3.CipherDemo decryptFile
+INFO: Starting decryption from file: fes.txt
+груд. 08, 2026 5:15:50 ПП task2_3.CipherDemo decryptFile
+SEVERE: Decryption I/O error for file: fes.txt
+java.io.FileNotFoundException: fes.txt (The system cannot find the file specified)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at task2_3.CipherDemo.decryptFile(CipherDemo.java:46)
+	at task2_3.CipherDemo.handleDecryptExistingFile(CipherDemo.java:146)
+	at task2_3.CipherDemo.main(CipherDemo.java:76)
+
+груд. 08, 2026 5:15:58 ПП task2_3.CipherDemo handleLanguageSelection
+INFO: Interface language switched to: de
+груд. 08, 2026 5:16:23 ПП task2_3.CipherDemo main
+INFO: CipherDemo exited normally.
+груд. 08, 2026 5:16:25 ПП task2_3.CipherDemo main
+INFO: CipherDemo started. Initial locale: en
